@@ -1,5 +1,7 @@
 # User Stories
 
+![](https://media.giphy.com/media/LZFE488LPIVEKNj2sp/giphy.gif)
+
 ##  New account creation and log in/ log out
 * I want to be able to create an account from the signup landing page.
 * I would like to be able to register a new account with my preferred UserName, Email, and Password on a clearly laid out form.
