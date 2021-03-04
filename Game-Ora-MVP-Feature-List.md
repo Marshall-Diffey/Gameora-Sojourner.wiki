@@ -1,3 +1,5 @@
+![](https://media.giphy.com/media/LZFE488LPIVEKNj2sp/giphy.gif)
+
 Game-Ora is a Quora clone website where users can create gaming related question threads, and other users can comment/answer those questions. Users can search based by keywords i.e. 'Warcraft 3' or 'tony hawk pro skater mission 1'.
 
 # 1. New account creation, log in, and log out
