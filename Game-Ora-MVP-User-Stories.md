@@ -10,7 +10,7 @@
     * So that I can seamlessly access the site's functionality.
 * When I enter invalid data on the sign-up form:
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-  * So that I can try again without needing to refill forms I entered valid data into.
+    * So that I can try again without needing to refill forms I entered valid data into.
 
 ## Login
 
@@ -35,15 +35,15 @@
 
 # Game-Ora
 
-## Creating a new question
+## Creating New Questions
 
-* As a logged in user I want to be able to create a new question.
+* As a logged in user I want to be able to create new questions.
   * When I'm on the /new-question page:
-    * I can write and submit a game question.
-     * So that other users can answer a question I have about a game.
+    * I want to be able to write and submit game-related questions.
+     * So that other users can answer my questions.
 * As a logged in user I would like to be able to edit any question I have asked in the past.
-   * So I can correct any mistakes I made when asking.
-* As a logged in user i'd like to be able to delete any past question I have posted.
+   * So that I can correct any mistakes I made.
+* As a logged in user I'd like to be able to delete any of the questions I have posted.
 
 
 ## Viewing Game-Ora Questions
