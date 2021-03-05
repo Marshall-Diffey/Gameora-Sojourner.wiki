@@ -17,9 +17,9 @@
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
    * When I'm on the /login page:
       * I would like to be able to enter my email and password on a clearly laid out form.
-       * I would like the website to log me in upon successful completion of the lob-up form.
+       * I would like the website to log me in upon successful completion of the log-in form.
          * So that I can seamlessly access the site's functionality.
-  * When I enter invalid data on the log-up form:
+  * When I enter invalid data on the log-in form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
       * So that I can try again without needing to refill forms I entered valid data into.
 
@@ -43,7 +43,7 @@
      * So that other users can answer a question I have about a game.
 * As a logged in user I would like to be able to edit any question I have asked in the past.
    * So I can correct any mistakes I made when asking.
-* As a logged in user i'd like to be able to delete any passed question I have posted.
+* As a logged in user i'd like to be able to delete any past question I have posted.
 
 
 ## Viewing Game-Ora Questions
@@ -76,6 +76,13 @@
     * I would like to be able to search based off of a specific topic.
        * So i can find a question that closely matches what I am looking for. 
 
+
+## Game-Ora Topics/Tags Sidebar
+
+* As a logged in user on the landing page,  I would like to see a sidebar with different topics to view.
+* Topics should be video game genre related i.e "MMORPG", "First Person Shooter",  "Sports".
+  * I would like to be able to click on a topic I was interested in and see related questions and answers.
+    * so i could browse for interesting questions to read.
 
 
 
