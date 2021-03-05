@@ -17,10 +17,9 @@ This page displays the ten most recent Game-Ora questions and their comments, as
 * GET /
 * GET /question-new
 * DELETE /questions/:id
-* POST /questions/:id/comments
 * PUT /questions/:id
-* PUT /questions/:id/comments/:id
 * GET /topics/:id
+* GET /questions/:id
 
 ## /question-new
 This page displays a form with which a logged in user can craft a new question, as well as a navigation bar with topics, home, and login/signup or logout buttons.
@@ -34,4 +33,5 @@ This page displays individual Questions with associated comments as well as a na
 * DELETE /questions/:id
 * POST /questions/:id/comments
 * DELETE /comments/:id
+* PUT /comments/:id
 * GET /topics/:id
