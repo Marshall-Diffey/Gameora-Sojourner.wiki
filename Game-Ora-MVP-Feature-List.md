@@ -15,10 +15,10 @@ Game-Ora is a Quora clone website where users can create gaming related question
 * Users, upon question creation, can choose topics and tags to affiliate with their questions
 
 
-# 4 Answers/comments 
+# 4 Comments 
 * Logged in users can answer/comment on other users questions 
-* Logged in users can edit and delete their comments/answers
-* All users can see comments and answers
+* Logged in users can edit and delete their comments
+* All users can see comments
 
 
 #  5. Searching
